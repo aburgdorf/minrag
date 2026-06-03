@@ -1,0 +1,6 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+litellm==1.59.8
+qdrant-client==1.12.2
+pydantic==2.10.5
+pydantic-settings==2.7.1
